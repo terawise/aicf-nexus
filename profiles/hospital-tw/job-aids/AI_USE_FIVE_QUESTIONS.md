@@ -1,5 +1,7 @@
 # AI 使用五問卡
 
+[English](AI_USE_FIVE_QUESTIONS.en.md) · [繁中首頁](../../../README.zh-TW.md) · [雙語目錄](../../../LANGUAGES.md) · [醫院導入範例](../HOSPITAL_PROFILE.md)
+
 1. 這是醫院核准的 AI 嗎？
 2. 這些資料可以輸入嗎？
 3. 我有這項功能的資格與權限嗎？

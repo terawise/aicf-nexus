@@ -1,5 +1,7 @@
 # AI 工具使用卡
 
+[English](AI_TOOL_USE_CARD_TEMPLATE.en.md) · [繁中首頁](../../../README.zh-TW.md) · [雙語目錄](../../../LANGUAGES.md) · [醫院導入範例](../HOSPITAL_PROFILE.md)
+
 - 工具名稱／版本：
 - 核准用途：
 - 禁止用途：
