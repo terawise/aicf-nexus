@@ -1,35 +1,40 @@
-# Change, retraining and revalidation record
+# Change, retraining and revalidation record / 變更、再訓練與再驗證紀錄
 
-## Change description
+[English](../README.md) · [繁體中文](../README.zh-TW.md) · [All templates / 範本目錄](README.md)
 
-- Current released version:
-- Proposed version:
-- Change owner and date:
-- Trigger: model / data / prompt / RAG / skill / tool / interface / supplier / use / population / policy / infrastructure
+> For private completion only. Use synthetic examples in public.
+> 請在受控環境填寫，公開討論僅使用合成資料。
 
-## Impact analysis
+## Change description / 變更說明
 
-- Intended-use change:
-- Risk / autonomy change:
-- Regulatory or medical-device implication:
-- Data and privacy implication:
-- Security threat-model change:
-- Clinical, human-factors and continuity implication:
+- Current released version / 現行發布版本
+- Proposed version / 擬議版本
+- Change owner and date / 變更負責人與日期
+- Trigger: model / data / prompt / RAG / skill / tool / interface / supplier / use / population / policy / infrastructure / 觸發項目含模型、資料、提示詞、檢索增強生成、技能、工具、介面、供應商、用途、族群、政策或基礎設施
 
-## Required evidence
+## Impact analysis / 影響分析
 
-- Regression suite:
-- Local revalidation:
-- Bias / subgroup analysis:
-- Security and red-team tests:
-- User training / disclosure update:
-- Rollback and migration test:
+- Intended-use change / 預定用途變更
+- Risk / autonomy change / 風險或自主程度變更
+- Regulatory or medical-device implication / 法規或醫療器材影響
+- Data and privacy implication / 資料與隱私影響
+- Security threat-model change / 資安威脅模型變更
+- Clinical, human-factors and continuity implication / 臨床、人因與作業持續影響
 
-## Decision
+## Required evidence / 必要證據
 
-- [ ] Minor controlled change
-- [ ] G10 revalidation required
-- [ ] GRACE-AI readmission required
-- [ ] New project / intended-use assessment required
-- [ ] Reject
-- Approval, conditions and effective date:
+- Regression suite / 回歸測試組
+- Local revalidation / 在地再驗證
+- Bias / subgroup analysis / 偏誤與子群分析
+- Security and red-team tests / 資安與紅隊測試
+- User training / disclosure update / 使用者訓練及告知更新
+- Rollback and migration test / 回復與移轉測試
+
+## Decision / 決議
+
+- [ ] Minor controlled change / 受控小幅變更
+- [ ] G10 revalidation required / 須執行 G10 再驗證
+- [ ] GRACE-AI readmission required / 須交 GRACE-AI 重新准入審查
+- [ ] New project / intended-use assessment required / 須重新評估立案或預定用途
+- [ ] Reject / 否決
+- Approval, conditions and effective date / 核准、附帶條件與生效日期

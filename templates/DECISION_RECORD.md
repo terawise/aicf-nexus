@@ -1,6 +1,11 @@
 # Decision record / 治理決議紀錄
 
-Blank research template. Keep completed records private. The review CLI cannot issue or sign a decision.
+[English](../README.md) · [繁體中文](../README.zh-TW.md) · [All templates / 範本目錄](README.md)
+
+> For private completion only. Use synthetic examples in public.
+> 請在受控環境填寫，公開討論僅使用合成資料。
+
+The review CLI cannot issue or sign a decision. 分流程式無法核發或簽署決議。
 
 | Field / 欄位 | Entry / 填寫內容 |
 |---|---|
@@ -20,3 +25,5 @@ Blank research template. Keep completed records private. The review CLI cannot i
 | Authorized signatures and decision date / 權責人簽署及決議日期 | |
 
 Record reference IDs in the controlled system. A score, a completed field or a test result alone cannot activate permissions.
+
+請在受控系統記錄參照編號。分數、填妥的表單或測試結果都無法單獨開通權限。
