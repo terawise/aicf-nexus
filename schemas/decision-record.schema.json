@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AICF Nexus Decision Record",
+  "type": "object",
+  "required": [
+    "application_id",
+    "decision",
+    "scope",
+    "autonomy_ceiling",
+    "evidence_version",
+    "review_date"
+  ],
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "enum": [
+        "REJECT",
+        "REMEDIATE",
+        "SANDBOX",
+        "PILOT",
+        "APPROVE",
+        "SUSPEND",
+        "RETIRE"
+      ]
+    },
+    "scope": {
+      "type": "string"
+    },
+    "prohibited_uses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "autonomy_ceiling": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "required_roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_version": {
+      "type": "string"
+    },
+    "runtime_controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "monitoring_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stop_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "approvers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true,
+  "description": "Illustrative record structure. Validation checks shape only. These records do not grant authority."
+}

@@ -1,0 +1,542 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AICF Nexus synthetic review input",
+  "type": "object",
+  "required": [
+    "application_id",
+    "version",
+    "intended_use",
+    "risk",
+    "requested_autonomy",
+    "evidence_level",
+    "real_workflow",
+    "ceilings",
+    "screen",
+    "hard_stops",
+    "controls",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "intended_use": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "risk": {
+      "enum": [
+        "R0",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    "requested_autonomy": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "evidence_level": {
+      "enum": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "real_workflow": {
+      "type": "boolean"
+    },
+    "ceilings": {
+      "type": "object",
+      "required": [
+        "legal",
+        "governance",
+        "care",
+        "forge",
+        "prism",
+        "clinical",
+        "continuity",
+        "vital",
+        "corrigibility",
+        "risk"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "legal": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "governance": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "care": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "forge": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "prism": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "clinical": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "continuity": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "vital": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "corrigibility": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        "risk": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      }
+    },
+    "screen": {
+      "type": "object",
+      "required": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Q1": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q2": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q3": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q4": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q5": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q6": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q7": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q8": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q9": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q10": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q11": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Q12": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "hard_stops": {
+      "type": "object",
+      "required": [
+        "HS-01",
+        "HS-02",
+        "HS-03",
+        "HS-04",
+        "HS-05",
+        "HS-06",
+        "HS-07",
+        "HS-08",
+        "HS-09",
+        "HS-10",
+        "HS-11"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "HS-01": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-02": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-03": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-04": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-05": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-06": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-07": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-08": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-09": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-10": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        },
+        "HS-11": {
+          "enum": [
+            "CLEAR",
+            "STOP"
+          ]
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "required": [
+        "AL-01",
+        "AL-02",
+        "AL-03",
+        "AL-04",
+        "GR-01",
+        "GR-02",
+        "GR-03",
+        "GR-04",
+        "CA-01",
+        "CA-02",
+        "CA-03",
+        "CA-04",
+        "FO-01",
+        "FO-02",
+        "FO-03",
+        "FO-04",
+        "PR-01",
+        "PR-02",
+        "PR-03",
+        "PR-04",
+        "VI-01",
+        "VI-02",
+        "VI-03",
+        "VI-04"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "AL-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "AL-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "AL-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "AL-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "GR-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "GR-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "GR-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "GR-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "CA-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "CA-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "CA-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "CA-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "FO-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "FO-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "FO-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "FO-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "PR-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "PR-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "PR-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "PR-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "VI-01": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "VI-02": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "VI-03": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "VI-04": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "AL",
+        "GR",
+        "CA",
+        "FO",
+        "PR",
+        "VI"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "AL": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "GR": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "CA": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "FO": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "PR": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "VI": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

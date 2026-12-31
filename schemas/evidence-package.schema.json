@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/aicf-nexus/evidence-package.schema.json",
+  "title": "AICF Nexus Evidence Package",
+  "type": "object",
+  "required": [
+    "application_id",
+    "application_name",
+    "intended_use",
+    "risk",
+    "requested_autonomy",
+    "legal_ceiling",
+    "governance_maturity",
+    "reviewer_competency",
+    "evidence_maturity",
+    "forge_gate",
+    "runtime_control_ceiling",
+    "clinical_responsibility_ceiling",
+    "operational_continuity_ceiling",
+    "corrigibility_score",
+    "dimension_scores",
+    "vetoes",
+    "evidence"
+  ],
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "application_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intended_use": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk": {
+      "enum": [
+        "R0",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    "requested_autonomy": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "legal_ceiling": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "governance_maturity": {
+      "enum": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ]
+    },
+    "reviewer_competency": {
+      "enum": [
+        "NONE",
+        "BASIC",
+        "PRACTITIONER",
+        "LEAD"
+      ]
+    },
+    "evidence_maturity": {
+      "enum": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "corrigibility_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "dimension_scores": {
+      "type": "object",
+      "required": [
+        "G",
+        "R",
+        "A",
+        "C",
+        "E",
+        "I"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "G": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "R": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "A": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "C": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "E": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "I": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "vetoes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "identifier",
+          "title",
+          "source",
+          "version"
+        ],
+        "properties": {
+          "identifier": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "sha256_digest": {
+            "type": "string",
+            "pattern": "^$|^[a-fA-F0-9]{64}$"
+          }
+        }
+      }
+    },
+    "forge_gate": {
+      "enum": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11"
+      ]
+    },
+    "runtime_control_ceiling": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "clinical_responsibility_ceiling": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "operational_continuity_ceiling": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "care_authorization": {
+      "type": "object",
+      "properties": {
+        "required_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "required_badges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tool_card_version": {
+          "type": "string"
+        },
+        "sop_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "operational_readiness": {
+      "type": "object",
+      "properties": {
+        "tool_card_complete": {
+          "type": "boolean"
+        },
+        "sop_tested": {
+          "type": "boolean"
+        },
+        "fallback_drilled": {
+          "type": "boolean"
+        },
+        "credential_access_match": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "description": "Illustrative record structure. Validation checks shape only. These records do not grant authority."
+}

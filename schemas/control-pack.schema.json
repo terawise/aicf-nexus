@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AICF Nexus Compiled Control Pack",
+  "type": "object",
+  "required": [
+    "application_id",
+    "requirements",
+    "decision_record",
+    "artifacts",
+    "evidence"
+  ],
+  "properties": {
+    "application_id": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision_record": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "owner",
+          "version"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "POLICY",
+              "SOP",
+              "CHECKLIST",
+              "TOOL_CARD",
+              "SYSTEM_RULE",
+              "CONTRACT",
+              "TEST",
+              "MONITOR"
+            ]
+          },
+          "owner": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "description": "Illustrative record structure. Validation checks shape only. These records do not grant authority."
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AICF Nexus CARE-AI Competency Passport",
+  "type": "object",
+  "required": [
+    "person_id",
+    "tier",
+    "status",
+    "authorizations"
+  ],
+  "properties": {
+    "person_id": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "tier": {
+      "enum": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+      ]
+    },
+    "badges": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "Clinical",
+          "Governance",
+          "Builder",
+          "Data",
+          "Security",
+          "Procurement",
+          "Evidence"
+        ]
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "U",
+          "C",
+          "B"
+        ]
+      }
+    },
+    "epa": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "level"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "authorizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool_id",
+          "max_risk",
+          "max_autonomy",
+          "expires_on"
+        ],
+        "properties": {
+          "tool_id": {
+            "type": "string"
+          },
+          "max_risk": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "max_autonomy": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "expires_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "active",
+        "limited",
+        "suspended",
+        "revoked",
+        "expired"
+      ]
+    },
+    "recredentialing_triggers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "description": "Illustrative record structure. Validation checks shape only. These records do not grant authority."
+}
