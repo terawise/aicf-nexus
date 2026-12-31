@@ -1,5 +1,7 @@
 # SOP-04 臨床高影響與外部通知控制
 
+[English](SOP-04.en.md) · [繁中首頁](../../../README.zh-TW.md) · [雙語目錄](../../../LANGUAGES.md) · [醫院導入範例](../HOSPITAL_PROFILE.md)
+
 ## 目的
 
 提供可判定、可升級、可留證的標準處理。

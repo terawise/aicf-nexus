@@ -1,5 +1,7 @@
 # SOP-03 AI 產出覆核與正式使用
 
+[English](SOP-03.en.md) · [繁中首頁](../../../README.zh-TW.md) · [雙語目錄](../../../LANGUAGES.md) · [醫院導入範例](../HOSPITAL_PROFILE.md)
+
 ## 目的
 
 提供可判定、可升級、可留證的標準處理。

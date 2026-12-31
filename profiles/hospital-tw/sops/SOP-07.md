@@ -1,5 +1,7 @@
 # SOP-07 模型、Prompt、RAG、Skill 與供應商變更
 
+[English](SOP-07.en.md) · [繁中首頁](../../../README.zh-TW.md) · [雙語目錄](../../../LANGUAGES.md) · [醫院導入範例](../HOSPITAL_PROFILE.md)
+
 ## 目的
 
 提供可判定、可升級、可留證的標準處理。
