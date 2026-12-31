@@ -1,5 +1,7 @@
 # 前線工具卡與控制包
 
+[English](cards.en.md) · [繁中首頁](../../README.zh-TW.md) · [雙語目錄](../../LANGUAGES.md) · [醫院導入範例](HOSPITAL_PROFILE.md)
+
 工具卡 ID 使用 H-01 至 H-08。作業程序另用 SOP-01 至 SOP-08，兩者的尾碼不代表對應關係。以 H-06 為例，監測異常時請參照 [SOP-05](sops/SOP-05.md) 處理事件。
 
 | 卡號 | 名稱 | 時機 | 處理 | 紀錄 |

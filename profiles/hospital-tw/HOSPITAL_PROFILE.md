@@ -1,8 +1,10 @@
 # AICF Nexus Hospital Profile
 
+[English](HOSPITAL_PROFILE.en.md) · [繁中首頁](../../README.zh-TW.md) · [雙語目錄](../../LANGUAGES.md)
+
 ## 臺灣醫院 AI 治理操作規範
 
-**Version:** 1.0.0-rc.7
+**Version:** 1.0.0-rc.8
 
 **Status:** Implementation profile for Taiwan hospitals
 
