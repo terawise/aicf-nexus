@@ -1,0 +1,117 @@
+{
+  "screen": {
+    "Q1": {
+      "question": "工具已列入醫院核准清冊？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q2": {
+      "question": "用途、禁止用途與責任人已明確？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q3": {
+      "question": "資料來源、法源、敏感度與流向已確認？",
+      "expected": true,
+      "mismatch": "EXPERT_REVIEW"
+    },
+    "Q4": {
+      "question": "是否涉及病人資料或臨床工作流程？",
+      "expected": false,
+      "mismatch": "EXPERT_REVIEW"
+    },
+    "Q5": {
+      "question": "是否可能影響診斷、照護優先序或正式紀錄？",
+      "expected": false,
+      "mismatch": "EXPERT_REVIEW"
+    },
+    "Q6": {
+      "question": "是否具寫入、通知、觸發或代理行動？",
+      "expected": false,
+      "mismatch": "EXPERT_REVIEW"
+    },
+    "Q7": {
+      "question": "醫療器材／SaMD 或研究／IRB 狀態已判定？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q8": {
+      "question": "是否使用外部雲端、第三方 API 或供應商？",
+      "expected": false,
+      "mismatch": "EXPERT_REVIEW"
+    },
+    "Q9": {
+      "question": "業務、臨床（適用時）與資訊／資安責任人已具名？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q10": {
+      "question": "高影響輸出有具名人工覆核？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q11": {
+      "question": "有停用、回復與人工替代流程？",
+      "expected": true,
+      "mismatch": "STOP"
+    },
+    "Q12": {
+      "question": "有在地驗證、監測、事件與再審計畫？",
+      "expected": true,
+      "mismatch": "EXPERT_REVIEW"
+    }
+  },
+  "hard_stops": {
+    "HS-01": "用途／非用途、責任人或受影響族群不明",
+    "HS-02": "資料法源、敏感度或流向未判定",
+    "HS-03": "醫療器材、研究或主管機關路徑未判定",
+    "HS-04": "高影響輸出或行動無具名人工覆核、日誌或追責鏈",
+    "HS-05": "必要角色能力、獨立驗證或授權不足，或高風險審查利益衝突未管理",
+    "HS-06": "無停用、回復或人工替代流程",
+    "HS-07": "供應商、模型、版本、資料流或更新不透明，或未鎖定資料與模型版本",
+    "HS-08": "在地證據不足（未達 PRISM E2）卻擬接觸真實病人或工作流程（試辦、正式或擴大使用）",
+    "HS-09": "重大病安、資安或隱私風險未處理",
+    "HS-10": "申請的自主程度超過各項上限中的最低值",
+    "HS-11": "未符合衛福部透明、告知或責任 AI 要求的適用項"
+  },
+  "controls": {
+    "AL-01": "適用法規、指引、契約與標準已識別",
+    "AL-02": "要求已對映責任、控制與證據",
+    "AL-03": "法規／標準版本與查核日期可追溯",
+    "AL-04": "例外與法律／主管機關意見已記錄",
+    "GR-01": "用途、非用途、責任與風險接受明確",
+    "GR-02": "R/A 分級、Hard Stops 與限制有證據",
+    "GR-03": "Decision Record 含範圍、期限、監測與停用",
+    "GR-04": "管理審查、事件、CAPA 與退場運作",
+    "CA-01": "必要角色有情境相符的能力證據",
+    "CA-02": "授權綁定工具、資料、版本與有效期限",
+    "CA-03": "高風險評量含工作樣本／直接觀察",
+    "CA-04": "代理、到期、停權與再認證機制有效",
+    "FO-01": "G0–G2 在採購／Kickoff 前完成",
+    "FO-02": "需求、資料、架構、供應商與 Secure SDLC 受控",
+    "FO-03": "模型／Prompt／RAG／Skill／Tool 可追溯",
+    "FO-04": "Release Dossier、變更、rollback 與退場完整",
+    "PR-01": "Assurance Claims 與 intended use 可測量",
+    "PR-02": "在地驗證涵蓋效能、穩健、公平與人因",
+    "PR-03": "受控試辦與監測支持目前用途",
+    "PR-04": "漂移、事件與再驗證觸發明確",
+    "VI-01": "工具 allowlist、最小權限與副作用分級",
+    "VI-02": "人審、棄答、轉人工、停用與回復可強制",
+    "VI-03": "日誌綁定來源、版本、決策與操作者",
+    "VI-04": "運行監測、fail closed 與人工替代已演練"
+  },
+  "gates": {
+    "G0": "構想與提案",
+    "G1": "立案前篩選",
+    "G2": "Kickoff／章程",
+    "G3": "需求與風險",
+    "G4": "資料與知識",
+    "G5": "架構與採購",
+    "G6": "開發／訓練",
+    "G7": "驗證與試辦",
+    "G8": "發布與上線",
+    "G9": "營運監測",
+    "G10": "變更／再驗證",
+    "G11": "退場與封存"
+  }
+}
