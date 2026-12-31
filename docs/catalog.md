@@ -1,6 +1,8 @@
 # 送審欄位與規則
 
-資料字典見 [catalog.json](../aicf_reference/catalog.json)。快篩採 JSON 布林值，問題不明時填 null 轉專業審查。未作答不可視為安全。
+[English](catalog.en.md) · [繁中首頁](../README.zh-TW.md) · [雙語目錄](../LANGUAGES.md)
+
+[英文欄位文字](labels.en.json)依相同編號對照。資料字典見 [catalog.json](../aicf_reference/catalog.json)。快篩採 JSON 布林值，問題不明時填 null 轉專業審查。未作答不可視為安全。
 
 ## 12 題快篩
 

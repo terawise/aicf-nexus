@@ -1,10 +1,10 @@
 # VITAL-AI
 
+[English](06_VITAL_AI.en.md) · [繁中首頁](../README.zh-TW.md) · [雙語目錄](../LANGUAGES.md) · [規則索引](catalog.md)
+
 可信任醫療 AI 運行與安全架構
 
 *Verifiable, Isolated, Typed, Auditable and Layered AI Runtime Architecture*
-
-[公開版導覽](../README.zh-TW.md) · [規則索引](catalog.md)
 
 ## 執行摘要
 
@@ -36,6 +36,7 @@ S0 推理／格式化、S1 唯讀、S2 草稿、S3 可逆寫入、S4 高影響�
 不變量是任何正常路徑都不得違反的結構性規則，例如未授權工具不可呼叫、來源與版本必須可追溯、高影響動作需具名核准、錯誤時 fail closed。它們應由程式與架構強制，而不是依賴模型記住規則。
 
 每一條不變量都需有測試與運行證據。若只能在政策文件中找到，卻無法在程式、設定或日誌中確認，就尚未成為真正的運行控制。
+
 | ID | 架構要求，須另行驗證 |
 | --- | --- |
 | INV-001 | 輸出綁定任務、來源、版本與決策 ID。 |

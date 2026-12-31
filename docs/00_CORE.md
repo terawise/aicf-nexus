@@ -1,10 +1,10 @@
 # AICF Nexus Core
 
+[English](00_CORE.en.md) · [繁中首頁](../README.zh-TW.md) · [雙語目錄](../LANGUAGES.md) · [規則索引](catalog.md)
+
 可信任醫療 AI 知識與保證體系總綱
 
 *Trustworthy Healthcare AI Knowledge and Assurance System*
-
-[公開版導覽](../README.zh-TW.md) · [規則索引](catalog.md)
 
 ## 執行摘要
 
@@ -214,4 +214,4 @@ ISO/IEC 42001 提供組織級 AI 管理系統要求。AICF Nexus 提供醫院情
 
 ## 9. 發表定位與限制
 
-本版提出一套可實作與追溯的醫療 AI 治理架構。現有測試只驗證合成案例的分流與動作檢查，無法證明病人結果改善、事件減少或通過第三方認證。後續可依[評估設計](evaluation.md)檢驗審查一致性、控制覆蓋率、事件偵測與工作負荷。
+本版提出一套可實作與追溯的醫療 AI 治理架構。現有測試只驗證合成案例的分流與動作檢查，無法證明病人結果改善、事件減少或通過第三方認證。後續可依[評估設計](evaluation.zh-TW.md)檢驗審查一致性、控制覆蓋率、事件偵測與工作負荷。

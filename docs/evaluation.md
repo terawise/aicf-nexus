@@ -1,6 +1,8 @@
 # Evaluation protocol
 
-[Home](../README.md) · [Design](../architecture/README.md) · [Source](../aicf_reference/core.py) · [Tests](../tests/test_review.py)
+[繁體中文](evaluation.zh-TW.md) · [English home](../README.md) · [Bilingual index](../LANGUAGES.md)
+
+[Source](../aicf_reference/core.py) · [Tests](../tests/test_review.py)
 
 ## What can be reproduced today
 

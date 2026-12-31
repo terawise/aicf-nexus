@@ -1,10 +1,10 @@
 # GRACE-AI
 
+[English](02_GRACE_AI.en.md) · [繁中首頁](../README.zh-TW.md) · [雙語目錄](../LANGUAGES.md) · [規則索引](catalog.md)
+
 醫療 AI 治理、風險與自主權框架
 
 *Governance, Risk and Autonomy Control for Healthcare AI*
-
-[公開版導覽](../README.zh-TW.md) · [規則索引](catalog.md)
 
 ## 執行摘要
 
@@ -142,7 +142,7 @@ GRACE-AI 的完整模型供治理者使用。Hospital Profile 將其編譯成：
 - 准入／限縮／停用決議摘要
 - SOP 與升級路徑
 
-一般員工不需要自行進行 風險、自主程度與治理成熟度判讀。其責任是依工具卡、SOP 與系統提示執行。
+一般員工不需要自行進行風險、自主程度與治理成熟度判讀。其責任是依工具卡、SOP 與系統提示執行。
 
 ## 9. 最小證據
 

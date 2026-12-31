@@ -1,10 +1,10 @@
 # CARE-AI
 
+[English](03_CARE_AI.en.md) · [繁中首頁](../README.zh-TW.md) · [雙語目錄](../LANGUAGES.md) · [規則索引](catalog.md)
+
 醫療 AI 角色、能力與授權框架
 
 *Clinical AI Roles, Competency and Authorization Framework*
-
-[公開版導覽](../README.zh-TW.md) · [規則索引](catalog.md)
 
 ## 執行摘要
 
