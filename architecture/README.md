@@ -1,6 +1,6 @@
 # Two decisions in one workflow
 
-[Home](../README.md) · [Control catalog](../docs/catalog.md) · [Research protocol](../docs/evaluation.md)
+[繁體中文](README.zh-TW.md) · [English home](../README.md) · [Bilingual index](../LANGUAGES.md)
 
 A signed decision may permit a qualified person to request a draft for a specific purpose. The implementation still needs to check the current person, task, source, policy and permitted action every time. An old decision cannot settle a request after a version change or revocation.
 
