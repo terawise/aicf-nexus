@@ -9,3 +9,8 @@ The README bundled as package metadata remains under CC BY 4.0.
 
 Third-party works linked from this repository remain under their respective
 terms. No endorsement by a healthcare organization is implied.
+
+授權範圍摘要（條款以各授權原文為準）
+程式、測試、範例、JSON 格式、設定與持續整合檔案採 Apache-2.0。
+框架文件、原創圖表、教材、範本及套件內的 README 採 CC BY 4.0。
+第三方資料依其原有授權。本專案無醫療機構背書。

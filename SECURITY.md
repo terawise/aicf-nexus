@@ -1,5 +1,7 @@
 # Security policy
 
+[繁體中文](SECURITY.zh-TW.md) · [English home](README.md) · [Bilingual index](LANGUAGES.md)
+
 ## Public-repository boundary
 
 Never submit patient data, protected health information, credentials, internal hostnames, security architecture, production logs, proprietary contracts or unredacted incident records.

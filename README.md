@@ -1,8 +1,10 @@
 # AICF Nexus
 
-**Healthcare AI governance and runtime assurance** · Public research candidate `v1.0.0-rc.7`
+**English** · [繁體中文](README.zh-TW.md) · [Bilingual index / 雙語目錄](LANGUAGES.md)
 
-[繁體中文](README.zh-TW.md) · [Architecture](architecture/README.md) · [Evaluation](docs/evaluation.md) · [Release notes](RELEASE.md)
+**Healthcare AI governance and runtime assurance** · Public research candidate `v1.0.0-rc.8`
+
+[Architecture](architecture/README.md) · [Evaluation](docs/evaluation.md) · [Release notes](RELEASE.md)
 
 A team has permission to draft a summary. Can the same tool send it to a patient? What if the source changes halfway through, or the operator loses permission?
 
@@ -33,22 +35,22 @@ A missing answer and an explicit veto have different remedies. Both prevent rout
 
 ## Read the framework
 
-[Core](docs/00_CORE.md) describes seven shared records spanning G0–G11, from a proposed use through retirement. The full chapters and the [Taiwan hospital profile](profiles/hospital-tw/HOSPITAL_PROFILE.md) are in Traditional Chinese. The [architecture guide](architecture/README.md) explains the model in English.
+[Core](docs/00_CORE.en.md) describes seven shared records spanning G0–G11, from a proposed use through retirement. The core, each chapter and the [Taiwan hospital profile](profiles/hospital-tw/HOSPITAL_PROFILE.en.md) are available in English and Traditional Chinese. Switch languages at the top of any chapter or use the [paired index](LANGUAGES.md).
 
 | Question | Domain | Evidence to inspect |
 |---|---|---|
-| Which obligations apply? | [ALIGN-AI](docs/01_ALIGN_AI.md) | Requirements and source register |
-| Who can decide, within what limits? | [GRACE-AI](docs/02_GRACE_AI.md) | Scoped decision with expiry and suspension terms |
-| Who can use and supervise it? | [CARE-AI](docs/03_CARE_AI.md) | Competency, delegation and revocation |
-| What was built or purchased? | [FORGE-AI](docs/04_FORGE_AI.md) | Versioned release and rollback plan |
-| Which claims are supported? | [PRISM-AI](docs/05_PRISM_AI.md) | Evaluation results, exclusions and monitoring |
-| What may happen right now? | [VITAL-AI](docs/06_VITAL_AI.md) | Action check, escalation and audit trail |
+| Which obligations apply? | [ALIGN-AI](docs/01_ALIGN_AI.en.md) | Requirements and source register |
+| Who can decide, within what limits? | [GRACE-AI](docs/02_GRACE_AI.en.md) | Scoped decision with expiry and suspension terms |
+| Who can use and supervise it? | [CARE-AI](docs/03_CARE_AI.en.md) | Competency, delegation and revocation |
+| What was built or purchased? | [FORGE-AI](docs/04_FORGE_AI.en.md) | Versioned release and rollback plan |
+| Which claims are supported? | [PRISM-AI](docs/05_PRISM_AI.en.md) | Evaluation results, exclusions and monitoring |
+| What may happen right now? | [VITAL-AI](docs/06_VITAL_AI.en.md) | Action check, escalation and audit trail |
 
 ## Adapt or evaluate
 
-- Start with the [decision record](templates/DECISION_RECORD.md) and [blank templates](templates/). Keep completed records in an authorized private system.
-- Inspect the [12 screening questions, 11 hard stops and 24 controls](docs/catalog.md) or their [JSON definitions](aicf_reference/catalog.json). Only the [review schema](schemas/review.schema.json) describes CLI input.
-- See [operating procedures](profiles/hospital-tw/HOSPITAL_PROFILE.md), [frontline cards](profiles/hospital-tw/cards.md), [evaluation limits](docs/evaluation.md) and [migration notes](CHANGELOG.md).
+- Start with the [decision record](templates/DECISION_RECORD.md) and [blank templates](templates/README.md). Keep completed records in an authorized private system.
+- Inspect the [12 screening questions, 11 hard stops and 24 controls](docs/catalog.en.md) or the [English labels](docs/labels.en.json) and [shared JSON definitions](aicf_reference/catalog.json). Only the [review schema](schemas/review.schema.json) describes CLI input.
+- See [operating procedures](profiles/hospital-tw/HOSPITAL_PROFILE.en.md), [frontline cards](profiles/hospital-tw/cards.en.md), [evaluation limits](docs/evaluation.md) and [migration notes](CHANGELOG.md).
 - Share synthetic reproductions only. Read [contribution guidance](CONTRIBUTING.md), [security](SECURITY.md) and [governance](GOVERNANCE.md) before submitting changes.
 
 ## Citation and terms

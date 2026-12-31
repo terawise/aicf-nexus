@@ -6,7 +6,7 @@ authors:
   - family-names: Yeh
     given-names: Chau-Che
     alias: Bob Yeh
-version: "1.0.0-rc.7"
+version: "1.0.0-rc.8"
 repository-code: "https://github.com/terawise/aicf-nexus"
 license:
   - Apache-2.0

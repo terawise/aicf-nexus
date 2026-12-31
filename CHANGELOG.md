@@ -1,5 +1,13 @@
 # Changes
 
+[繁體中文](CHANGELOG.zh-TW.md) · [English home](README.md) · [Bilingual index](LANGUAGES.md)
+
+## 1.0.0-rc.8 · English and Traditional Chinese
+
+- Add English editions of the core, all six domains, Taiwan profile, cards and procedures. Add Traditional Chinese architecture and evaluation guides.
+- Provide a paired reading index, reciprocal links, twelve bilingual templates and English rule labels. Keep a single source of decision logic.
+- Test links, labels and rule consistency. Preserve RC7 routing, permission boundaries and synthetic examples.
+
 ## 1.0.0-rc.7 · public research candidate
 
 This candidate combines selected framework documentation from the RC6 narrative edition with the revised RC5.1 review criteria. It has a new reference interface. The older packages are independent inputs, not a linear upgrade sequence.

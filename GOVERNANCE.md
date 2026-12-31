@@ -1,5 +1,7 @@
 # Maintaining the framework
 
+[繁體中文](GOVERNANCE.zh-TW.md) · [English home](README.md) · [Bilingual index](LANGUAGES.md)
+
 The maintainer reviews changes to the research repository. Decisions taken here have no authority over a healthcare institution or any patient workflow.
 
 | Change | Evidence to include |

@@ -1,5 +1,7 @@
 # Contributing
 
+[繁體中文](CONTRIBUTING.zh-TW.md) · [English home](README.md) · [Bilingual index](LANGUAGES.md)
+
 Use only fully synthetic inputs. Do not submit hospital documents, deployment details, private URLs, credentials, patient material or production logs, even in a screenshot.
 
 1. Identify the rule or lifecycle gate and the decision it protects.
