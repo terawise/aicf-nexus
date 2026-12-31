@@ -1,0 +1,22 @@
+# Decision record / 治理決議紀錄
+
+Blank research template. Keep completed records private. The review CLI cannot issue or sign a decision.
+
+| Field / 欄位 | Entry / 填寫內容 |
+|---|---|
+| Application, record ID, version and prior decision / 案號、版本及前次決議 | |
+| Decision, reasons and dissent / 決議、理由與不同意見 | |
+| Approved purpose, exclusions, users and setting / 用途、禁止事項、使用者及場域 | |
+| Data, suppliers, model, tools and release baseline / 資料、供應商、模型、工具與發布基線 | |
+| Applicable obligations and supporting references / 適用要求與依據 | |
+| Risk, autonomy requested and lowest supported ceiling / 風險、申請自主權及最低上限 | |
+| Hard stops, unresolved issues and corrective work / 停止條件、未決事項與改善工作 | |
+| Role, competency, human review and revocation / 角色、資格、人工覆核與撤權 | |
+| Evidence version, subgroup limitations and remaining risk / 證據版本、族群限制及殘餘風險 | |
+| Allowed actions, prohibited effects and audit requirements / 允許動作、禁止的副作用與稽核要求 | |
+| Monitoring, pause trigger, fallback and recovery owner / 監測、暫停條件、人工替代與回復負責人 | |
+| Effective date, expiry, next review and material change triggers / 生效、到期、再審及變更條件 | |
+| Independent reviewer, conflicts and risk acceptance authority / 獨立審查人、利益衝突與風險接受者 | |
+| Authorized signatures and decision date / 權責人簽署及決議日期 | |
+
+Record reference IDs in the controlled system. A score, a completed field or a test result alone cannot activate permissions.
