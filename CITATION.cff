@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the version of the framework or software you evaluated."
+type: software
+title: "AICF Nexus: Healthcare AI Governance and Runtime Assurance"
+authors:
+  - family-names: Yeh
+    given-names: Chau-Che
+    alias: Bob Yeh
+version: "1.0.0-rc.7"
+repository-code: "https://github.com/terawise/aicf-nexus"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - health AI
+  - clinical AI governance
+  - agent evaluation
+  - VITAL-GRACE
+  - Taiwan
+abstract: "A research framework and offline reference implementation for routing healthcare AI proposals, documenting governance decisions and testing action boundaries using synthetic examples."
