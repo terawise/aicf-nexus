@@ -38,3 +38,11 @@
 - [ ] New project / intended-use assessment required / 須重新評估立案或預定用途
 - [ ] Reject / 否決
 - Approval, conditions and effective date / 核准、附帶條件與生效日期
+
+## Offline candidate comparison / 離線候選改版比較
+
+- Parent revision, candidate and one proposed difference / 前版、候選版及單一變更
+- Failure trace reference, required behavior and counterexample / 失敗紀錄參照、預期行為及反例
+- Frozen evaluation rules, independent reviewer, paired outcomes / 固定評分規則、獨立審查者與配對結果
+- Held-out coverage, exposed cases retired, regression decision / 盲測涵蓋範圍、已揭露題目汰換與回歸判定
+- Monitoring owner, freeze trigger, rollback verification, G10 record / 監測人、凍結條件、回復驗證與 G10 紀錄
