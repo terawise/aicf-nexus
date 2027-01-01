@@ -54,3 +54,7 @@ This is a design specification. The supplied replay evaluates isolated events an
 A draft-only tool gains a notification feature. Keep notification disabled. Update the application profile and risk register, review the new recipient and data flow, and specify a separate authorization condition. Add a regression fixture for a denied notification. Seek a new decision with evidence of the control. If the change fails, restore the earlier baseline and retain the incident record.
 
 The [change form](../templates/CHANGE_RETRAINING_REVALIDATION.md) and [decision record](../templates/DECISION_RECORD.md) support this handoff.
+
+## Boundary between the loops
+
+The [RC9 simulation](../profiles/agentic-ai/profile.en.md) separates pending jobs, review holds, revocation and downstream receipts. An offline improvement loop uses reviewed evidence to propose changes. Both refer to a decision ID. A candidate cannot update active permissions.
