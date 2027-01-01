@@ -4,7 +4,7 @@
 
 ## 臺灣醫院 AI 治理操作規範
 
-**Version:** 1.0.0-rc.8
+**Version:** 1.0.0-rc.9
 
 **Status:** Implementation profile for Taiwan hospitals
 
@@ -127,3 +127,7 @@ AI 清冊、工具卡版本、申請與准入、能力與授權、驗證、人�
 | 驗證與監測 |  | ● | ● | ● | ● | ● |
 | 權限、日誌、停用 |  | ● | ● | ● | ● | ● |
 | Decision Record | ● | ● | ● | ● | ● | ● |
+
+## 相關規範與代理治理
+
+[資料審查](data.md) · [多智能體治理](../agentic-ai/profile.md)
