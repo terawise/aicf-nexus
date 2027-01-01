@@ -25,8 +25,8 @@ def pairs():
 class TestLanguages(unittest.TestCase):
     def test_reciprocal_language_links(self):
         pages = list(pairs())
-        self.assertEqual(len(pages), 27)
-        self.assertEqual(len({p for pair in pages for p in pair}), 54)
+        self.assertEqual(len(pages), 30)
+        self.assertEqual(len({p for pair in pages for p in pair}), 60)
         for en, zh in pages:
             for src, dst in ((en, zh), (zh, en)):
                 nav = read(src).splitlines()[2]
@@ -80,3 +80,29 @@ class TestLanguages(unittest.TestCase):
             title = read(path).splitlines()[0]
             self.assertRegex(title, "[A-Za-z]")
             self.assertRegex(title, "[一-龥]")
+
+    def test_rc9_cases_and_sources(self):
+        wanted = {f"P0-{n:02}" for n in range(1, 10)} | {f"P1-{n:02}" for n in range(1, 4)}
+        test_ids = re.findall(r"def test_(P[01])_(\d\d)_",
+                              read("tests/test_assurance.py") + read("tests/test_delegation.py"))
+        self.assertEqual({"-".join(parts) for parts in test_ids}, wanted)
+        entries = json.loads(read("profiles/hospital-tw/requirements.json"))
+        self.assertEqual(len({item["id"] for item in entries}), 9)
+        for item in entries:
+            self.assertEqual(set(item["trigger"]), {"en", "zh-TW"})
+            self.assertEqual(item["applicability"], "UNASSESSED")
+            for ending in (".en.md", ".md"):
+                self.assertIn(item["source_url"], links(read("profiles/hospital-tw/data" + ending)))
+        for en, zh in pairs():
+            for pattern in (r"^\| (P[01]-\d\d) ", r"^\| \[(TW-[A-Z0-9-]+|TS-[0-9-]+|PAS-\d+)\]"):
+                self.assertEqual(re.findall(pattern, read(en), re.M), re.findall(pattern, read(zh), re.M))
+            if en.name == "profile.en.md":
+                self.assertEqual(set(re.findall(r"^\| (P[01]-\d\d) ", read(en), re.M)), wanted)
+            if en.name in ("data.en.md", "evidence.en.md", "profile.en.md"):
+                self.assertEqual([v for v in links(read(en)) if v.startswith("https://")],
+                                 [v for v in links(read(zh)) if v.startswith("https://")])
+
+    def test_quickstart_parity(self):
+        commands = lambda name: re.findall(r"^python -B .+$", read(name), re.M)
+        self.assertEqual(commands("README.md"), commands("README.zh-TW.md"))
+        self.assertIn("python -B -m aicf_reference.runtime", commands("README.md"))
