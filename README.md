@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md) · [Bilingual index / 雙語目錄](LANGUAGES.md)
 
-**Healthcare AI governance and runtime assurance** · Public research candidate `v1.0.0-rc.8`
+**Healthcare AI governance and runtime assurance** · Public research candidate `v1.0.0-rc.9`
 
 [Architecture](architecture/README.md) · [Evaluation](docs/evaluation.md) · [Release notes](RELEASE.md)
 
@@ -12,6 +12,12 @@ AICF Nexus separates two decisions. **GRACE-AI** records who may accept risk and
 
 > This is a personal research project by Chau-Che (Bob) Yeh. All examples are synthetic. The software cannot grant authority, issue notifications, write to a clinical record or establish clinical safety.
 
+## RC9 | Agentic AI governance and controlled evolution
+
+Can a second worker send a notice while the first waits for review? Exercise a shared pause, a lost acknowledgement and a revoked queued job in memory. Candidate changes go to a separate evaluation loop. No candidate can release itself.
+
+[Walkthrough and 12 acceptance cases](profiles/agentic-ai/profile.en.md) · [Taiwan data review](profiles/hospital-tw/data.en.md) · [Research map](docs/evidence.en.md)
+
 ## Try a case in under a minute
 
 From this directory, use Python 3.10 or newer. No installation, API key, network access or model is needed.
@@ -19,10 +25,11 @@ From this directory, use Python 3.10 or newer. No installation, API key, network
 ```sh
 python -B -m aicf_reference examples/review.json
 python -B -m aicf_reference.replay
+python -B -m aicf_reference.runtime
 python -B -m unittest discover -s tests -v
 ```
 
-The first command returns `COMMITTEE_REVIEW` with `authorized: false`. The second checks six draft scenarios. Substitute a file below in the first command to see the effect of one changed field.
+The first command returns `COMMITTEE_REVIEW` with `authorized: false`. The second checks six draft scenarios. The third simulates two workers sharing a review scope and returns one mock receipt. The fourth runs the full suite. Substitute a file below in the first command to see the effect of one changed field.
 
 | Input | Change from the complete example | Expected route |
 |---|---|---|
