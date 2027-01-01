@@ -101,3 +101,7 @@ Require named roles, evidence of competence and comparable experience, secure so
 ## 11. Measures
 
 Track role coverage, differences between actual and approved permissions, expired competence, critical failures, override quality, incident learning, substitute coverage and performance after training. Link educational activity to evidence of improved work.
+
+### RC9 implementation notes
+
+Verify responder qualifications at handoff. Keep an unanswered request open and escalate at the deadline. [Checks](../profiles/agentic-ai/profile.en.md)

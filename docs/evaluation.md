@@ -61,3 +61,7 @@ These public resources provide context. The thresholds and code in this reposito
 - [FUTURE-AI · international consensus guideline](https://www.bmj.com/content/388/bmj-2024-081554)
 - [NIST · AI Risk Management Framework](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10)
 - [American Medical Association · governance framework for agentic AI](https://www.ama-assn.org/system/files/governance-framework-agentic-ai.pdf)
+
+## RC9 scope
+
+If either side of draft replay supplies `parent_task` or `agent_id`, both fields must be present and match on both sides. The six-field example is unchanged. See [delegation and recovery checks](../profiles/agentic-ai/profile.en.md) and the [comparison plan](evidence.en.md).

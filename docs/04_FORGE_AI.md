@@ -102,3 +102,7 @@ ALIGN 提供要求。GRACE 提供決策與上限。CARE 提供具資格角色。
 資源有限的醫院可先從新案 intake、Project Charter、資產版本、發布卷宗與變更流程開始。這五項可快速建立最基本追溯，再逐步導入完整 Secure AI SDLC、自動化測試與 MLOps。
 
 先建立 G0、G1、G2、G7、G8、G10 六個關鍵 Gate，再逐步深化資料、工程與供應商控制。未完成 G0 不應啟動正式採購或 Kickoff。
+
+### RC9 實作對照
+
+分別管理執行環境、工具及記憶版本。即使模型不變，擴充範圍仍於 G10 複查。 [檢查方式](../profiles/agentic-ai/profile.md)

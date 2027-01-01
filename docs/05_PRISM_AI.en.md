@@ -83,3 +83,7 @@ Frontline users follow tool cards, review procedures and reporting rules. They r
 Include evidence both for and against deployment. Record data gaps, limits on generalization and untested scenarios in the decision record. Convert them into restrictions and monitoring requirements.
 
 Select appropriate resources for the study, such as FUTURE-AI, DECIDE-AI, CONSORT-AI, SPIRIT-AI, TRIPOD+AI, STARD-AI, CLAIM or PROBAST+AI. Following a reporting guideline alone cannot establish evidence quality or replace ethical, regulatory or clinical judgment.
+
+### RC9 implementation notes
+
+Compare outcomes and action traces independently. Report load strata and false blocks alongside missed stops. [Checks](../docs/evidence.en.md)

@@ -101,3 +101,7 @@ Rules and interpretations vary by date, jurisdiction and facts. For high-risk or
 ## Scope of agentic systems
 
 Taiwan’s Ministry of Health and Welfare states that its [guidance on generative AI in healthcare institutions](https://dep.mohw.gov.tw/DOMA/cp-2708-87421-106.html), issued on 29 May 2026, did not include AI agents in its scope. Assess content generation, tool use and external actions separately. The controls for agents in this project are independent research proposals without regulatory endorsement.
+
+### RC9 implementation notes
+
+Record source revision, jurisdiction, effective dates, trigger, owner and case evidence. Keep unassessed rows open. [Checks](../profiles/hospital-tw/data.en.md)
