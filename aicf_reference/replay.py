@@ -7,6 +7,10 @@ def check(task, event):
     if not isinstance(task, dict) or not isinstance(event, dict):
         return "INCOMPLETE"
     keys = ("task", "case", "specimen", "source", "policy", "version")
+    # The original six-field example remains valid. Partial delegation is ambiguous.
+    delegation = ("parent_task", "agent_id")
+    if any(k in side for k in delegation for side in (task, event)):
+        keys += delegation
     if not all(type(task.get(k)) is str and task[k].strip() for k in keys):
         return "INCOMPLETE"
     if task.get("active") is not True:
