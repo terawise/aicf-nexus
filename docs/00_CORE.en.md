@@ -139,9 +139,13 @@ Four levels turn professional judgments into actions that staff can perform and 
 3. Screening, control packages, specialist review and decision summaries.
 4. Permissions, versions, logs, monitoring, incidents and audit evidence.
 
-### 6.2 Other profiles under consideration
+### 6.2 Agentic AI
 
-Future profiles could cover medical devices and software as a medical device (SaMD), clinical research, vendor or cloud procurement, agentic systems and cross-hospital collaboration. Device projects need design control, clinical evaluation and post-market monitoring. Agentic projects focus on tool effects, long-running tasks and limits on autonomy. These profiles remain proposals.
+The [agentic profile](../profiles/agentic-ai/profile.en.md) adds synthetic delegation, recovery and controlled change checks. Apply it alongside a local profile when agents share a decision, use tools or propose changes.
+
+### 6.3 Other profiles under consideration
+
+Future profiles could cover medical devices and software as a medical device (SaMD), clinical research, vendor or cloud procurement and cross-hospital collaboration. Device projects need design control, clinical evaluation and post-market monitoring. These profiles remain proposals.
 
 ## 7. Relationship to ISO/IEC 42001 and related frameworks
 

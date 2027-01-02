@@ -8,6 +8,9 @@ Open either edition below. Use the first link on a chapter page to switch langua
 
 | English | 繁體中文 |
 |---|---|
+| [Agentic AI](profiles/agentic-ai/profile.en.md) | [多智能體治理](profiles/agentic-ai/profile.md) |
+| [Taiwan data review](profiles/hospital-tw/data.en.md) | [臺灣資料審查](profiles/hospital-tw/data.md) |
+| [Research map](docs/evidence.en.md) | [研究對照](docs/evidence.md) |
 | [Project overview](README.md) | [專案導覽](README.zh-TW.md) |
 | [Core framework](docs/00_CORE.en.md) | [總綱](docs/00_CORE.md) |
 | [ALIGN-AI · Requirements](docs/01_ALIGN_AI.en.md) | [ALIGN-AI 法規對映](docs/01_ALIGN_AI.md) |

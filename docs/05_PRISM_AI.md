@@ -98,3 +98,7 @@ Hospital Profile 將 PRISM 的專業要求轉成可操作的驗證清單與監�
 PRISM 報告應同時呈現支持與不支持部署的證據，避免只展示最佳指標。限制、資料缺口、外推範圍與未測情境應放在 Decision Record 可見的位置，並轉成使用限制與監測要求。
 
 依研究類型採 FUTURE-AI、DECIDE-AI、CONSORT-AI、SPIRIT-AI、TRIPOD+AI、STARD-AI、CLAIM 或 PROBAST+AI 等。報告指引不等於證據品質，也不取代倫理、法規或臨床判定。
+
+### RC9 實作對照
+
+分別評估結果及執行軌跡，依負載分層並列誤擋與漏攔。 [檢查方式](../docs/evidence.md)

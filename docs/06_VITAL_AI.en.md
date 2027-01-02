@@ -84,3 +84,7 @@ Check for failed controls under identity misuse, excess authority, prompt inject
 ## 9. Limitations
 
 Runtime controls can enforce a defined policy. Decisions about law, clinical benefit and tolerable risk belong to accountable reviewers. When the upstream decision is incomplete, block execution or refer it for review. This is a reference architecture. Each site needs additional engineering and validation. It provides neither medical device authorization nor certification of clinical safety.
+
+### RC9 implementation notes
+
+Check each delegated effect at dispatch. Verify the downstream state before retrying uncertain work. [Checks](../profiles/agentic-ai/profile.en.md)

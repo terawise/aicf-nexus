@@ -79,3 +79,7 @@ ALIGN supplies requirements. GRACE supplies decisions and ceilings. CARE identif
 ## 10. Minimum implementation
 
 Begin with intake, a charter, asset versioning, release dossiers and change records. Prioritize G0, G1, G2, G7, G8 and G10, then deepen data, engineering and supplier controls, automated tests and MLOps. Complete G0 before formal procurement or kickoff.
+
+### RC9 implementation notes
+
+Version the harness, tools and memory independently. Reassess scope at G10 even when the model is unchanged. [Checks](../profiles/agentic-ai/profile.en.md)

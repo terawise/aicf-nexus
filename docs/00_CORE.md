@@ -179,14 +179,17 @@ Taiwan Hospital Profile 的設計目標不是把員工訓練成治理專家，�
 
 前線同仁無須理解全部框架。但任何簡化後的表單或 SOP，都必須能追溯到核心要求、責任與證據。
 
-### 6.2 其他預留 Profile
+### 6.2 多智能體治理
 
-不同 Profile 回答的是「同一核心如何在不同情境落地」。例如 Medical Device Profile 會加強設計控制、臨床評估與上市後監測。Agentic AI Profile 會加強工具副作用、長程任務與自主行動限制。各 Profile 可共用同一 Evidence Plane，避免重新建立彼此不相容的治理系統。
+[多智能體治理範例](../profiles/agentic-ai/profile.md)提供合成的委派、恢復與受控改版檢查。代理共用決議、呼叫工具或提出變更時，搭配在地導入範例使用。
+
+### 6.3 其他預留 Profile
+
+不同 Profile 回答的是「同一核心如何在不同情境落地」。例如 Medical Device Profile 會加強設計控制、臨床評估與上市後監測。各 Profile 可共用同一 Evidence Plane，避免重新建立彼此不相容的治理系統。
 
 - Medical Device / SaMD Profile
 - Clinical Research Profile
 - Vendor / SaaS Procurement Profile
-- Agentic AI Profile
 - Cross-hospital Federation Profile
 
 ## 7. 與 ISO/IEC 42001 及其他框架的關係

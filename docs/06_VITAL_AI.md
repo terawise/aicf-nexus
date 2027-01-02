@@ -95,3 +95,7 @@ PDP、Skill/Tool Registry、結構化 Audit Ledger、應用／技能／模型／
 VITAL-AI 可以強制已知政策，卻不能自行決定法律、臨床效益或可接受風險。若上游 Decision Record 不完整，正確行為是 fail closed 或轉人工，而不是由 runtime 猜測組織意圖。
 
 VITAL-AI 是參考架構，不是醫療器材軟體或臨床安全認證。實作需依場域、系統與法規進一步工程化與驗證。
+
+### RC9 實作對照
+
+執行前逐一核對委派動作。結果不明時先查接收端狀態，再判定能否重試。 [檢查方式](../profiles/agentic-ai/profile.md)

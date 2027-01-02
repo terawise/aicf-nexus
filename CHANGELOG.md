@@ -2,6 +2,12 @@
 
 [繁體中文](CHANGELOG.zh-TW.md) · [English home](README.md) · [Bilingual index](LANGUAGES.md)
 
+## 1.0.0-rc.9 · Agentic governance and controlled evolution
+
+- Add an agentic profile, Taiwan data review, a research map, nine source entries and twelve synthetic acceptance cases.
+- Add offline runtime, decision consistency, memory and candidate checks. Keep proposal routing unchanged.
+- Drafts supplying either parent or agent identity now need both on each side. Existing six-field drafts need no migration.
+
 ## 1.0.0-rc.8 · English and Traditional Chinese
 
 - Add English editions of the core, all six domains, Taiwan profile, cards and procedures. Add Traditional Chinese architecture and evaluation guides.

@@ -27,3 +27,12 @@ The review CLI cannot issue or sign a decision. 分流程式無法核發或簽�
 Record reference IDs in the controlled system. A score, a completed field or a test result alone cannot activate permissions.
 
 請在受控系統記錄參照編號。分數、填妥的表單或測試結果都無法單獨開通權限。
+
+## Delegated actions / 委派動作
+
+| Evidence / 證據 | Reference / 參照 |
+|---|---|
+| Parent task, worker identity and delegation chain / 上游任務、代理身分及委派鏈 | |
+| Shared pause scope, business action key and receiver / 共同暫停範圍、業務動作識別碼及接收端 | |
+| Qualified reviewer, acknowledgement deadline and backup / 合格覆核者、確認期限及備援人員 | |
+| Receipt reconciliation, unresolved outcomes and disposition / 收據對帳、未確認結果及處理情形 | |

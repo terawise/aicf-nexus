@@ -1,15 +1,30 @@
-# AICF Nexus v1.0.0-rc.8
+# AICF Nexus v1.0.0-rc.9
 
-**English and Traditional Chinese · 繁體中文與英文**
+**Agentic AI governance and controlled evolution · 多智能體治理與受控改版**
 
-[English overview](README.md) · [繁體中文導覽](README.zh-TW.md) · [Document index / 文件對照](LANGUAGES.md)
+[English](README.md) · [繁體中文](README.zh-TW.md) · [30 paired guides / 30 組雙語文件](LANGUAGES.md)
 
-This research preview pairs the core, six assurance domains, architecture, evaluation protocol, review catalog and Taiwan hospital guidance in English and Traditional Chinese. Every procedure and job aid has a counterpart. The twelve templates put both languages on one form.
+## English
 
-Use the language links below a chapter title to switch to the corresponding page. Both editions use the same decision logic. Screening answers, identifiers, JSON fields and route codes are unchanged. Software tests use synthetic cases and cannot establish clinical effectiveness or authorize deployment.
+The [agentic profile](profiles/agentic-ai/profile.en.md) follows two workers sharing a review hold. It tests delegation, action limits, withdrawal, receipt recovery and human handoff. Offline candidate comparisons are separate from execution. The [Taiwan review](profiles/hospital-tw/data.en.md) introduces a versioned source register. The [research map](docs/evidence.en.md) separates published work from preprints and identifies an experiment still to run.
 
-本次研究預發行版提供總綱、六大領域、執行架構、評估設計、規則索引及臺灣醫院導入文件的繁中與英文對照。每份作業程序及前線輔助工具都有對應版本，12 份範本則採雙語並列。
+The four review examples and six basic draft cases remain compatible. When either side supplies `agent_id` or `parent_task`, both identifiers must now be present and match on both sides. The new decision check is separate from the archival schema. No input grants authority.
 
-點選章節標題下方的語言連結即可切換。兩種語言共用相同的判斷邏輯。快篩答案、識別碼、JSON 欄位及分流代碼維持不變。測試只使用合成案例，無法證明臨床效益或授權上線。
+## 繁體中文
 
-[Changes / 版本差異](CHANGELOG.md) · [Evaluation](docs/evaluation.md) · [評估設計](docs/evaluation.zh-TW.md)
+[多智能體治理](profiles/agentic-ai/profile.md)以兩個共用覆核範圍的代理示範委派、動作限制、撤權、收據對帳及人工交接。候選改版另以離線方式比較。[臺灣資料審查](profiles/hospital-tw/data.md)新增可追溯版本的來源清冊。[研究對照](docs/evidence.md)分列已發表研究、預印本與尚待執行的實驗。
+
+原有四個提案與六個基本草稿範例維持相容。任一側帶有 `agent_id` 或 `parent_task` 時，雙方都須提供兩個識別碼且相符。決議一致性檢查與封存格式分開，任何輸入皆無法核發權限。
+
+## Reproduce / 重現方式
+
+Python 3.10+ · Standard library only / 僅需標準函式庫
+
+```sh
+python -B -m unittest discover -s tests -v
+python -B -m aicf_reference.runtime
+```
+
+The simulation yields one receipt and `authorized=false`. Synthetic software checks do not establish patient benefit, regulatory compliance or deployment readiness.
+
+模擬結果為一筆收據及 `authorized=false`。合成案例只用於檢查程式行為，無法證明病人效益、法規符合性或上線準備已完成。

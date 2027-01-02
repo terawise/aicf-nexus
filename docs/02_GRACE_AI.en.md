@@ -129,3 +129,7 @@ The proposer answers a short factual screen. Specialists classify risk and auton
 ## 9. Minimum evidence
 
 Retain the inventory, meeting and decision records, conflicts, exceptions, risk acceptance, monitoring, incidents, management review, CAPA, reassessments and retirement records. A later reviewer should be able to reconstruct the decision, its date, evidence and owner, what risk remained and what would reopen it. Link monitoring and incidents back to the decision.
+
+### RC9 implementation notes
+
+Separate archival format checks from decision consistency and live enforcement. A review route grants no authority. [Checks](../profiles/agentic-ai/profile.en.md)

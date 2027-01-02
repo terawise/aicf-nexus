@@ -4,7 +4,7 @@
 
 ## Operating guidance for hospitals in Taiwan
 
-**Version 1.0.0-rc.8** · Research implementation profile
+**Version 1.0.0-rc.9** · Research implementation profile
 
 Staff should be able to act safely using instructions they can understand, steps they can perform and decisions the system can trace.
 
@@ -109,3 +109,7 @@ Keep the inventory, tool card versions, requests and decisions, competence and a
 | Validation and monitoring | | ● | | ● | ● | ● |
 | Permissions, logs and shutdown | | ● | ● | ● | | ● |
 | Decision record | ● | ● | ● | ● | ● | ● |
+
+## Related reviews
+
+[Data pathways](data.en.md) · [Agentic profile](../agentic-ai/profile.en.md)

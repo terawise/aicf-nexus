@@ -2,7 +2,7 @@
 
 [English](README.md) · **繁體中文** · [雙語目錄 / Bilingual index](LANGUAGES.md)
 
-**公開研究候選版 v1.0.0-rc.8**　葉兆哲 Chau-Che (Bob) Yeh
+**公開研究候選版 v1.0.0-rc.9**　葉兆哲 Chau-Che (Bob) Yeh
 
 [總綱](docs/00_CORE.md) · [臺灣醫院導入範例](profiles/hospital-tw/HOSPITAL_PROFILE.md) · [版本差異](CHANGELOG.zh-TW.md)
 
@@ -10,9 +10,15 @@
 
 VITAL–GRACE 把問題拆成兩次判斷。**GRACE-AI** 記錄誰能核准、核准哪些用途、哪些風險由誰承擔。**VITAL-AI** 在每次動作前重新核對權限、資料來源與動作範圍。AICF Nexus 把這兩項判斷接上人員能力、工程、法規與驗證證據，讓日後的變更也能追溯。
 
-> 這是個人研究成果。範例全用合成資料，程式只示範送審分流及草稿檢查，沒有臨床寫入、對外通知或核准上線的功能。尚未驗證臨床效益。
+> 這是個人研究成果。範例全用合成資料，程式示範送審分流、草稿檢查與離線代理模擬，沒有臨床寫入、對外通知或核准上線的功能。尚未驗證臨床效益。
 
 總綱、六大領域、臺灣醫院導入文件和八份 SOP 均可從頁首切換語言。[文件對照表](LANGUAGES.md)可直接開啟任一語言的章節。12 份空白範本的中英文欄位並列，兩種語言共用一套判斷規則。
+
+## RC9｜多智能體治理與受控改版
+
+當一個代理等待人工覆核，另一個代理還能送出通知嗎？範例示範同一授權範圍的暫停、收據遺失後的對帳及排隊後撤權。所有動作都在記憶體中模擬。改版建議另經獨立評估，程式無法自行發布。
+
+[操作與 12 組驗收案例](profiles/agentic-ai/profile.md) · [臺灣資料審查](profiles/hospital-tw/data.md) · [研究對照](docs/evidence.md)
 
 ## 先動手跑一次
 
@@ -21,10 +27,11 @@ VITAL–GRACE 把問題拆成兩次判斷。**GRACE-AI** 記錄誰能核准、�
 ```sh
 python -B -m aicf_reference examples/review.json
 python -B -m aicf_reference.replay
+python -B -m aicf_reference.runtime
 python -B -m unittest discover -s tests -v
 ```
 
-第一個指令會顯示 `COMMITTEE_REVIEW`。所有分流結果的 `authorized` 都是 `false`。第二個指令重播六個草稿情境，包含來源缺漏、檢體錯配、嘗試通知、撤權與步數用盡。第三個指令檢查規則是否照預期執行。
+第一個指令會顯示 `COMMITTEE_REVIEW`。所有分流結果的 `authorized` 都是 `false`。第二個指令重播六個草稿情境，包含來源缺漏、檢體錯配、嘗試通知、撤權與步數用盡。第三個指令模擬兩個代理共用授權，預期只會有一筆模擬收據。第四個指令執行完整測試。
 
 可把第一行的檔名替換成下列範例，觀察單一條件如何改變處置。
 

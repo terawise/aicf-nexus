@@ -61,3 +61,7 @@
 - [FUTURE-AI 國際共識指引](https://www.bmj.com/content/388/bmj-2024-081554)
 - [NIST 人工智慧風險管理框架](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10)
 - [美國醫學會代理型 AI 治理框架](https://www.ama-assn.org/system/files/governance-framework-agentic-ai.pdf)
+
+## RC9 的執行範圍
+
+草稿任一側帶有 `parent_task` 或 `agent_id` 時，雙方兩欄都要完整且相符。六欄舊例維持原行為。另見[委派與恢復驗收](../profiles/agentic-ai/profile.md)及[研究比較設計](evidence.md)。
