@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,7 +9,8 @@ description = "Offline research examples for the AICF Nexus healthcare AI assura
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Chau-Che (Bob) Yeh"}]
-license = {file = "LICENSE-CODE"}
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CODE", "LICENSE-DOCUMENTATION"]
 dependencies = []
 
 [project.scripts]

@@ -28,3 +28,26 @@ python -B -m aicf_reference.runtime
 The simulation yields one receipt and `authorized=false`. Synthetic software checks do not establish patient benefit, regulatory compliance or deployment readiness.
 
 模擬結果為一筆收據及 `authorized=false`。合成案例只用於檢查程式行為，無法證明病人效益、法規符合性或上線準備已完成。
+
+## Distribution verification / 發行套件驗證
+
+The RC9 software version and governance rules remain unchanged. The source distribution includes the research inputs, tests, bilingual documentation and SHA-256 manifest; the wheel contains the offline reference package and its catalog. SPDX distribution metadata records both existing licenses; the per-file license map in LICENSE is unchanged.
+
+RC9 軟體版本及治理規則維持不變。原始碼發行套件（sdist）包含研究輸入、測試、雙語文件及 SHA-256 清冊；wheel 僅提供離線參考程式與規則目錄。SPDX 發行中繼資料記錄既有雙授權，LICENSE 的各類檔案授權範圍不變。
+
+From a clean checkout / 於乾淨的專案工作目錄：
+
+```sh
+python -B scripts/verify_release.py source
+python -m pip install "build==1.3.0" "setuptools==84.2.1" "wheel==0.48.0"
+python -m build --no-isolation
+python -B scripts/verify_release.py artifacts dist
+python -m venv .venv
+.venv/bin/python -m pip install --no-index --no-deps dist/*.whl
+.venv/bin/python -m pip check
+.venv/bin/python -I -B scripts/verify_release.py installed
+```
+
+The [CI workflow](.github/workflows/tests.yml) also installs the sdist in a separate environment and runs the source tests from the unpacked archive. When intentionally changing tracked release files, stage the intended files and run `python -B scripts/verify_release.py manifest` before reviewing the manifest diff. The checksum manifest detects content drift; it is not a signature or a guarantee of bit-identical builds.
+
+[CI 流程](.github/workflows/tests.yml) 另以獨立環境安裝 sdist，並從解壓縮的發行套件重新執行測試。若有意變更受 Git 追蹤的發行檔案，先將預定變更加入 Git index，再執行 `python -B scripts/verify_release.py manifest` 並審查清冊差異。雜湊清冊用於檢查內容差異，不是數位簽章，也不保證每次建置位元完全相同。

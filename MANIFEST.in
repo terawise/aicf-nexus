@@ -1,0 +1,14 @@
+# Ship the research inputs and acceptance tests in the source distribution,
+# without expanding the dependency-free runtime wheel.
+include .gitignore
+include *.md VERSION CITATION.cff LICENSE* MANIFEST.sha256
+graft .github
+graft architecture
+graft docs
+graft examples
+graft profiles
+graft schemas
+graft scripts
+graft templates
+graft tests
+global-exclude __pycache__ *.py[cod] .DS_Store
